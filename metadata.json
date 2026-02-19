@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Maddy & Matty Universe",
+  "description": "An interactive web experience dedicated to the protagonists of WBStory, Maddy and Matty, featuring AI-powered storytelling and character interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
